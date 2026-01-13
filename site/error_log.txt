@@ -1,0 +1,7 @@
+2025-11-11 18:45:55 - ERROR: User not found with phone number: 01849524741
+2025-11-11 18:59:30 - ERROR: No SMS content received
+2025-11-11 18:59:33 - ERROR: No SMS content received
+2025-11-11 18:59:36 - ERROR: No SMS content received
+2025-11-11 18:59:39 - ERROR: No SMS content received
+2025-11-11 18:59:42 - ERROR: No SMS content received
+2025-11-11 19:08:03 - ERROR: No SMS content received
